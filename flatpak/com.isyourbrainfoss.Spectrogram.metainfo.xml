@@ -33,6 +33,16 @@
     <category>Science</category>
   </categories>
   <content_rating type="oars-1.1"/>
+  <screenshots>
+    <screenshot type="default">
+      <image>https://isyourbrainfoss.github.io/spectrogram/images/stft-light.jpg</image>
+      <caption>Live scrolling spectrogram</caption>
+    </screenshot>
+    <screenshot>
+      <image>https://isyourbrainfoss.github.io/spectrogram/images/fft.jpg</image>
+      <caption>Live spectrum with a frequency readout</caption>
+    </screenshot>
+  </screenshots>
   <releases>
     <release version="0.1.2" date="2026-10-20"/>
     <release version="0.1.1" date="2026-09-15"/>
