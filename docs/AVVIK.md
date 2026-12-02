@@ -2,6 +2,36 @@
 
 Deviations from tracking Flutter stable for this app. Each entry records what changed, why, which files, the sha256, the off switch, and the rollback.
 
+## 2026-12-02 — Developer tag uses id io.github.isyourbrainfoss
+
+### What
+
+AppStream metadata now uses the modern `<developer id="io.github.isyourbrainfoss"><name>isyourbrainfoss</name></developer>` element instead of the legacy `<developer_name>`. The name shown in Bazaar was already `isyourbrainfoss`.
+
+### Why
+
+The other apps in the signed Flatpak repo use this tag, so the catalog can carry the same developer id.
+
+### Files
+
+- `flatpak/com.isyourbrainfoss.Spectrogram.metainfo.xml`
+- `CHANGELOG.md`
+- `docs/AVVIK.md`
+
+### sha256
+
+| File | sha256 |
+| --- | --- |
+| `flatpak/com.isyourbrainfoss.Spectrogram.metainfo.xml` | `db743be89e26a3eac5559d93ac2fe738d454e853d0ebe8ad219ffce427d4f644` |
+
+### Off switch
+
+None.
+
+### Rollback
+
+Revert this entry's commit.
+
 ## 2026-11-21 — Pin Flutter 3.47.8 (no Wayland subsurface renderer)
 
 ### What

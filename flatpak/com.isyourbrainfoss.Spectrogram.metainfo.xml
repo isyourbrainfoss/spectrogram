@@ -5,7 +5,9 @@
   <summary>Live microphone spectrogram for Linux</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
-  <developer_name>isyourbrainfoss</developer_name>
+  <developer id="io.github.isyourbrainfoss">
+    <name>isyourbrainfoss</name>
+  </developer>
   <description>
     <p>
       Capture the microphone and view a real-time spectrogram (time × frequency,
