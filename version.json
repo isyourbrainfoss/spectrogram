@@ -1,8 +1,8 @@
 {
-  "version": "build-25",
-  "versionName": "build-25",
-  "versionCode": 25,
-  "sha256sum": "a998c3d4778d50f02811147bfff923c5266a9125d88675216edeefc1a45bb5dd",
+  "version": "build-26",
+  "versionName": "build-26",
+  "versionCode": 26,
+  "sha256sum": "c552b26f9db84e5b3fe445b022c97e9e9a7fa022c06f04c4dd63236c65f41e76",
   "url": "https://raw.githubusercontent.com/isyourbrainfoss/spectrogram/gh-pages/spectrogram-arm64-v8a.apk",
-  "uploadTimestamp": 1796043241000
+  "uploadTimestamp": 1796246464000
 }
