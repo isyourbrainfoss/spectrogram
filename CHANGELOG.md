@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- The AppStream developer name uses the modern `<developer>` tag with name `isyourbrainfoss`.
 ### Fixed — plot axis labels
 
 - Y-axis labels no longer clip at the top of the plot (12 kHz read as "2 kHz"),
